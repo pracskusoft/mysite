@@ -1,35 +1,62 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-   <title>Patalenszki Zoltán</title>
-   <link rel="stylesheet" href="index.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zoltán Patalenszki's personal website: technology and many other interests.">
+  <title>Zoltán Patalenszki — Personal website</title>
+  <link rel="stylesheet" href="index.css">
 </head>
-<header>
-   <a href="index.html"><img src="images/hu.svg" width="30px" height="20px" title="magyarul"></a>
-</header>
 <body>
-   <div class="container">
-      <img src="images/my_photo.jpg" alt="Patalenszki Zoltán" width="200" height="200" float="left">
-      <h4>Welcome on my page!</h4>
-      <p id="introduction">
-         I am Zoltán Patalenszki. I have 25 years experience in the field of database administration.I works primarly with
-         Oracle and MsSql databases but have limited experience with PostgreSQL, MySql and MariaDB.
-      </p>
-   </div>
-   <div class="badges">
-      <div class="badges_column">
-         <img src="badges\OCI2024GAIOCP_vagott.jpg" alt="Professional Oracle Cloud Infrastructure AI"
-            id="oracle_badges" title="Professional Oracle Cloud Infrastructure AI">
-         <img src="badges\OCI23MCCA_vagott.jpg" alt="Associate Oracle Cloud Infrastructure Multicloud Architect"
-            id="oracle_badges" title="Associate Oracle Cloud Infrastructure Multicloud Architect">
-         <img src="badges\OCI2023CAA_vagott.jpg" alt="Associate Oracle Cloud Infrastructure Architect"
-            id="oracle_badges" title="Associate Oracle Cloud Infrastructure Architect">
-      </div>
-   </div>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="index_en.html" aria-label="Zoltán Patalenszki, home"><span class="brand-mark">PZ<span>.</span></span><span class="brand-text">Patalenszki<br>Zoltán</span></a>
+      <nav class="language" aria-label="Choose language"><a href="index.html" lang="hu" hreflang="hu">HU</a><span aria-hidden="true">/</span><span aria-current="page">EN</span></nav>
+    </div>
+    <nav class="main-nav wrap" aria-label="Topics">
+      <a href="#informatika">Technology</a><a href="#novenyek">Plants</a><a href="#konyvek">Books</a><a href="#regisegek">Antiques</a><a href="#receptek">Recipes</a><a href="#tortenelem">History</a><a href="#egyeb">Other</a>
+    </nav>
+  </header>
 
+  <main id="content">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Welcome to my website</p>
+        <h1 id="hero-title">There are many paths to <em>discovery.</em></h1>
+        <p class="hero-lead">I'm Zoltán Patalenszki. This is my personal website, a place for my professional and personal interests.</p>
+        <a class="button" href="#about">Get to know me <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-center"><span>IDEAS</span><strong>&amp;</strong><span>DISCOVERIES</span></div><span class="art-star star-one">✳</span><span class="art-star star-two">✳</span><span class="art-caption">A PERSONAL COLLECTION</span></div>
+      <div class="hero-index"><span>01 / 03</span><span>THOUGHTS, STORIES, DISCOVERIES</span></div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="section-label"><span>01</span> / ABOUT ME</div>
+        <div class="about-content">
+          <div class="about-heading"><div><p class="eyebrow">Glad you're here</p><h2 id="about-title">A little <em>about me.</em></h2></div><div class="portrait-frame"><img src="images/my_photo.jpg" alt="Portrait of Zoltán Patalenszki"></div></div>
+          <div class="about-copy"><p class="large-copy">I have 25 years of experience working with databases.</p><p>I have worked primarily with Oracle and Microsoft SQL Server databases, and have also gained some experience with PostgreSQL, MySQL and MariaDB.</p><p>Beyond technology, I'm interested in many other subjects. In time, I hope to make room for them here too.</p></div>
+          <div class="credentials"><p class="small-heading">ORACLE CLOUD CERTIFICATIONS</p><div class="badge-list"><img src="badges/OCI2024GAIOCP_vagott.jpg" alt="Oracle Cloud Infrastructure AI Professional"><img src="badges/OCI23MCCA_vagott.jpg" alt="Oracle Cloud Infrastructure Multicloud Architect Associate"><img src="badges/OCI2023CAA_vagott.jpg" alt="Oracle Cloud Infrastructure Architect Associate"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="topics section" id="topics" aria-labelledby="topics-title">
+      <div class="wrap"><div class="topics-top"><div><div class="section-label"><span>02</span> / MY INTERESTS</div><h2 id="topics-title">Many interests, <em>one place.</em></h2></div><p>A small collection of the things that interest me. More content is coming soon.</p></div>
+        <div class="topic-grid">
+          <article class="topic-card" id="informatika"><span class="topic-number">01</span><span class="topic-icon" aria-hidden="true">⌘</span><h3>Technology</h3><p>Coming soon</p></article>
+          <article class="topic-card" id="novenyek"><span class="topic-number">02</span><span class="topic-icon" aria-hidden="true">✳</span><h3>Plants</h3><p>Coming soon</p></article>
+          <article class="topic-card" id="konyvek"><span class="topic-number">03</span><span class="topic-icon" aria-hidden="true">▤</span><h3>Books</h3><p>Coming soon</p></article>
+          <article class="topic-card" id="regisegek"><span class="topic-number">04</span><span class="topic-icon" aria-hidden="true">◇</span><h3>Antiques</h3><p>Coming soon</p></article>
+          <article class="topic-card" id="receptek"><span class="topic-number">05</span><span class="topic-icon" aria-hidden="true">✺</span><h3>Recipes</h3><p>Coming soon</p></article>
+          <article class="topic-card" id="tortenelem"><span class="topic-number">06</span><span class="topic-icon" aria-hidden="true">◷</span><h3>History</h3><p>Coming soon</p></article>
+          <article class="topic-card topic-card-last" id="egyeb"><span class="topic-number">07</span><span class="topic-icon" aria-hidden="true">✧</span><h3>Other</h3><p>Coming soon</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="contact section" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><div class="section-label"><span>03</span> / GET IN TOUCH</div><h2 id="contact-title">Let's talk<span>.</span></h2><p>Have a thought or a question? Feel free to write.</p></div><a class="contact-link" href="mailto:zoltan.patalenszki@gmail.com">zoltan.patalenszki@gmail.com <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>© Zoltán Patalenszki</span><span>Thanks for stopping by.</span><a href="#content">Back to top ↑</a></div></footer>
 </body>
-<footer>
-   <p>Patalenszki Zoltán © 2025</p>
-</footer>
 </html>

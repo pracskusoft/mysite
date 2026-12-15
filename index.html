@@ -1,37 +1,62 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="hu">
 <head>
-   <title>Patalenszki Zoltán</title>
-   <link rel="stylesheet" href="index.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Patalenszki Zoltán személyes oldala: informatika és sok más érdeklődési terület.">
+  <title>Patalenszki Zoltán — Személyes oldal</title>
+  <link rel="stylesheet" href="index.css">
 </head>
-<header>
-   <a href="index_en.html"><img src="images/gb.svg" width="30px" height="20px" title="in english"></a>
-</header>
 <body>
-   <div class="container">
-      <img src="images/my_photo.jpg" alt="Patalenszki Zoltán" width="200" height="200" float="left">
-      <h4>Üdvözöllek az oldalamon!</h4>
-      <p id="introduction">
-         Patalenszki Zoltán vagyok. 25 éves tapasztalattal rendelkezem adatbázisok területén.
-         Elsősorban Oracle és MSSql adatbázisokkal dolgoztam, de érintőlegesen megismerkedtem PostgreSQL, MySql és
-         MariaDB
-         adatbáziskezelőkkel is.
-      </p>
-   </div>
-   <div class="badges">
-      <div class="badges_column">
-         <img src="badges\OCI2024GAIOCP_vagott.jpg" alt="Professional Oracle Cloud Infrastructure AI"
-            id="oracle_badges" title="Professional Oracle Cloud Infrastructure AI">
-         <img src="badges\OCI23MCCA_vagott.jpg" alt="Associate Oracle Cloud Infrastructure Multicloud Architect"
-            id="oracle_badges" title="Associate Oracle Cloud Infrastructure Multicloud Architect">
-         <img src="badges\OCI2023CAA_vagott.jpg" alt="Associate Oracle Cloud Infrastructure Architect"
-            id="oracle_badges" title="Associate Oracle Cloud Infrastructure Architect">
-      </div>
-   </div>
+  <a class="skip-link" href="#tartalom">Ugrás a tartalomra</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="index.html" aria-label="Patalenszki Zoltán, főoldal"><span class="brand-mark">PZ<span>.</span></span><span class="brand-text">Patalenszki<br>Zoltán</span></a>
+      <nav class="language" aria-label="Nyelvválasztás"><span aria-current="page">HU</span><span aria-hidden="true">/</span><a href="index_en.html" lang="en" hreflang="en">EN</a></nav>
+    </div>
+    <nav class="main-nav wrap" aria-label="Témakörök">
+      <a href="#informatika">Informatika</a><a href="#novenyek">Növények</a><a href="#konyvek">Könyvek</a><a href="#regisegek">Régiségek</a><a href="#receptek">Receptek</a><a href="#tortenelem">Történelem</a><a href="#egyeb">Egyéb</a>
+    </nav>
+  </header>
 
+  <main id="tartalom">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Üdvözöllek az oldalamon</p>
+        <h1 id="hero-title">A tudásnak sokféle <em>útja van.</em></h1>
+        <p class="hero-lead">Patalenszki Zoltán vagyok. Ez a személyes oldalam, ahol helyet kapnak a szakmai és személyes érdeklődési területeim.</p>
+        <a class="button" href="#bemutatkozas">Ismerj meg <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-center"><span>ÖTLETEK</span><strong>&amp;</strong><span>FELFEDEZÉSEK</span></div><span class="art-star star-one">✳</span><span class="art-star star-two">✳</span><span class="art-caption">EGY SZEMÉLYES GYŰJTEMÉNY</span></div>
+      <div class="hero-index"><span>01 / 03</span><span>GONDOLATOK, TÖRTÉNETEK, FELFEDEZÉSEK</span></div>
+    </section>
+
+    <section class="about section" id="bemutatkozas" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="section-label"><span>01</span> / BEMUTATKOZÁS</div>
+        <div class="about-content">
+          <div class="about-heading"><div><p class="eyebrow">Örülök, hogy itt vagy</p><h2 id="about-title">Egy kicsit <em>rólam.</em></h2></div><div class="portrait-frame"><img src="images/my_photo.jpg" alt="Patalenszki Zoltán portréja"></div></div>
+          <div class="about-copy"><p class="large-copy">25 év tapasztalattal rendelkezem az adatbázisok területén.</p><p>Elsősorban Oracle és Microsoft SQL Server adatbázisokkal dolgoztam, de érintőlegesen megismerkedtem a PostgreSQL, MySQL és MariaDB adatbázis-kezelőkkel is.</p><p>A technológia mellett sok más téma is érdekel. Ezen az oldalon idővel ezeknek is szeretnék helyet adni.</p></div>
+          <div class="credentials"><p class="small-heading">ORACLE CLOUD TANÚSÍTVÁNYOK</p><div class="badge-list"><img src="badges/OCI2024GAIOCP_vagott.jpg" alt="Oracle Cloud Infrastructure AI Professional"><img src="badges/OCI23MCCA_vagott.jpg" alt="Oracle Cloud Infrastructure Multicloud Architect Associate"><img src="badges/OCI2023CAA_vagott.jpg" alt="Oracle Cloud Infrastructure Architect Associate"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="topics section" id="temakorok" aria-labelledby="topics-title">
+      <div class="wrap"><div class="topics-top"><div><div class="section-label"><span>02</span> / AMI ÉRDEKEL</div><h2 id="topics-title">Sok téma, <em>egy helyen.</em></h2></div><p>Egy kis gyűjtemény mindabból, ami foglalkoztat. A tartalmak hamarosan érkeznek.</p></div>
+        <div class="topic-grid">
+          <article class="topic-card" id="informatika"><span class="topic-number">01</span><span class="topic-icon" aria-hidden="true">⌘</span><h3>Informatika</h3><p>Hamarosan</p></article>
+          <article class="topic-card" id="novenyek"><span class="topic-number">02</span><span class="topic-icon" aria-hidden="true">✳</span><h3>Növények</h3><p>Hamarosan</p></article>
+          <article class="topic-card" id="konyvek"><span class="topic-number">03</span><span class="topic-icon" aria-hidden="true">▤</span><h3>Könyvek</h3><p>Hamarosan</p></article>
+          <article class="topic-card" id="regisegek"><span class="topic-number">04</span><span class="topic-icon" aria-hidden="true">◇</span><h3>Régiségek</h3><p>Hamarosan</p></article>
+          <article class="topic-card" id="receptek"><span class="topic-number">05</span><span class="topic-icon" aria-hidden="true">✺</span><h3>Receptek</h3><p>Hamarosan</p></article>
+          <article class="topic-card" id="tortenelem"><span class="topic-number">06</span><span class="topic-icon" aria-hidden="true">◷</span><h3>Történelem</h3><p>Hamarosan</p></article>
+          <article class="topic-card topic-card-last" id="egyeb"><span class="topic-number">07</span><span class="topic-icon" aria-hidden="true">✧</span><h3>Egyéb</h3><p>Hamarosan</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="contact section" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><div class="section-label"><span>03</span> / KAPCSOLAT</div><h2 id="contact-title">Beszélgessünk<span>.</span></h2><p>Van egy gondolatod vagy kérdésed? Írj bátran.</p></div><a class="contact-link" href="mailto:zoltan.patalenszki@gmail.com">zoltan.patalenszki@gmail.com <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>© Patalenszki Zoltán</span><span>Köszönöm, hogy benéztél.</span><a href="#tartalom">Vissza az elejére ↑</a></div></footer>
 </body>
-<footer>
-   <p>Patalenszki Zoltán © 2025 <a href= "mailto:zoltan.patalenszki@gmail.com">zoltan.patalenszki@gmail.com</a></p>
-</footer>
 </html>
