@@ -41,19 +41,7 @@ h1 em, h2 em { color: #7d9255; font-weight: 400; }
 .button { display: inline-flex; gap: 50px; align-items: center; background: var(--green); color: white; text-decoration: none; padding: 17px 20px; margin-top: 16px; font-size: 12px; font-weight: 700; }
 .button:hover { background: #34594c; }
 .button span { font-size: 17px; }
-.hero-art { position: relative; width: min(100%, 430px); aspect-ratio: 1; justify-self: center; border-radius: 50%; background: #e6ead9; overflow: hidden; }
-.orbit { position: absolute; inset: 14%; border: 1px solid #aebda3; border-radius: 50%; }
-.orbit-one { transform: rotate(38deg) scaleX(.55); }
-.orbit-two { transform: rotate(-38deg) scaleX(.55); }
-.hero-art::before, .hero-art::after { content: ""; position: absolute; border: 1px solid #aebda3; border-radius: 50%; }
-.hero-art::before { inset: 22%; }
-.hero-art::after { inset: 8%; }
-.art-center { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; }
-.art-center span, .art-caption { font-size: 9px; font-weight: 700; letter-spacing: .2em; color: #697f65; }
-.art-center strong { color: #6d865e; font: italic 80px/.9 Georgia, serif; }
-.art-star { position: absolute; color: #70885d; font-size: 22px; }
-.star-one { top: 22%; left: 20%; }.star-two { right: 20%; bottom: 23%; }
-.art-caption { position: absolute; bottom: 12%; width: 100%; text-align: center; font-size: 8px; }
+.hero-art { width: min(100%, 430px); height: auto; justify-self: center; }
 .hero-index { position: absolute; bottom: 26px; left: 0; right: 0; display: flex; justify-content: space-between; color: #89978b; font-size: 9px; font-weight: 700; letter-spacing: .12em; }
 .section { padding-block: 105px; }
 .about { background: #e9ecdf; }
